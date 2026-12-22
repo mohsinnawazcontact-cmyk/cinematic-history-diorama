@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "2.0.0",
+  "brand": {
+    "name": "Mohsin Nawaz",
+    "handle": "@mohsinnawaztalks",
+    "hostName": "Mohsin Nawaz",
+    "hostRole": "Host & Creator",
+    "spokenLanguage": "ur",
+    "onScreenLanguage": "en",
+    "editorialRule": "Urdu voiceover only. Zero narration captions or subtitles on screen. On-screen text is restricted strictly to editorial English era markers (e.g., 1779, 1804), historical dossier labels, maps, charts, and lower thirds."
+  },
+  "video": {
+    "width": 1920,
+    "height": 960,
+    "aspectRatio": "2:1",
+    "renderFps": 24,
+    "previewFps": 60,
+    "cutoutStepFps": 12,
+    "colorSpace": "bt709",
+    "visualBeatSeconds": {
+      "hookShotMin": 2.4,
+      "hookShotMax": 4.4,
+      "explainerHoldMax": 8.0
+    },
+    "safeArea": {
+      "marginX": 96,
+      "marginY": 64
+    }
+  },
+  "colors": {
+    "core": {
+      "primaryAmber": "#ECC30B",
+      "pacificBlue": "#1984CC",
+      "darkNavy": "#13293D",
+      "coolOffWhite": "#E8F1F2",
+      "mutedWarmOrange": "#F37748"
+    },
+    "surfaces": {
+      "warmPaper": "#F4EFE6",
+      "charcoalInk": "#18222D",
+      "slateStudioWall": "#4A6E82",
+      "crtBlack": "#0B0E12",
+      "whiteboardWood": "#A97142",
+      "paperGridLine": "#D8D2C5",
+      "paperWipeTan": "#D4B872"
+    },
+    "semantic": {
+      "primaryTextOnDark": "#ECC30B",
+      "secondaryTextOnDark": "#E8F1F2",
+      "primaryTextOnPaper": "#18222D",
+      "mutedTextOnPaper": "#4A5968",
+      "lowerThirdBg": "#13293D",
+      "lowerThirdDot": "#F37748",
+      "highlighterSweep": "rgba(236, 195, 11, 0.40)",
+      "alertPinMetric": "#F37748",
+      "hostAttireAnchor": "#1984CC"
+    },
+    "chartSeries": {
+      "baselinePrimary": "#1984CC",
+      "baselineSecondary": "#13293D",
+      "focusAlert": "#F37748",
+      "highlightBand": "rgba(236, 195, 11, 0.40)"
+    }
+  },
+  "typography": {
+    "display": {
+      "family": "Montserrat",
+      "weights": [700, 800],
+      "titleTransform": "uppercase",
+      "letterSpacing": "0.03em"
+    },
+    "editorial": {
+      "family": "Merriweather",
+      "weights": [400, 700],
+      "styles": ["normal", "italic"]
+    },
+    "scalePx": {
+      "eraMarker": 108,
+      "chapterTitle": 64,
+      "chartTitle": 42,
+      "lowerThirdName": 38,
+      "lowerThirdRole": 20,
+      "dossierTitle": 28,
+      "sourceCitation": 16
+    }
+  },
+  "engine3D": {
+    "library": "three@0.147.0",
+    "toneMapping": "ACESFilmicToneMapping",
+    "toneMappingExposure": 1.05,
+    "shadowMapType": "PCFSoftShadowMap",
+    "shadowBias": -0.0008,
+    "shadowNormalBias": 0.05,
+    "fogType": "FogExp2",
+    "transitions": ["paperWipe", "slideLeft", "lightLeak", "whipZoom", "cut"]
+  },
+  "characterRig": {
+    "proportions": "1:7.5 realistic human",
+    "style": "chiaroscuro-engraving-cutout",
+    "forbidCartoonShapes": true,
+    "forbidFloatingCollars": true,
+    "animationCadenceFps": 12,
+    "features": [
+      "saccade-eye-gaze",
+      "natural-eyelid-blinks",
+      "2-joint-articulated-arms",
+      "chest-breathing",
+      "optional-png-head-override"
+    ]
+  },
+  "layout": {
+    "host": {
+      "anchor": "left-or-right-third",
+      "widthPercent": 32,
+      "captureType": "green-screen",
+      "dropShadow": "12px 10px 26px rgba(0, 0, 0, 0.65)"
+    },
+    "lowerThird": {
+      "position": "bottom-left",
+      "x": 96,
+      "yFromBottom": 72,
+      "paddingX": 24,
+      "paddingY": 14,
+      "borderRadius": 10,
+      "dotSize": 12
+    }
+  },
+  "audio": {
+    "targetIntegratedLufs": -16,
+    "truePeakDbTp": -1.0,
+    "targetLraLu": 4.0,
+    "musicBedDuckDb": -20,
+    "sfxBuckets": [
+      "paper-rustle",
+      "marker-sweep",
+      "shutter-click",
+      "riser-hit",
+      "whoosh"
+    ]
+  },
+  "assetPolicy": {
+    "allowProcedural3DDioramas": true,
+    "allowArticulatedChiaroscuroPuppets": true,
+    "optionalRealPngCutoutOverride": true,
+    "forbidCartoonStickFigures": true,
+    "forbidOnScreenCaptions": true
+  }
+}
